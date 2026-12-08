@@ -1,0 +1,242 @@
+
+/* Main application layout */
+
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.app-header {
+    margin-bottom: 36px;
+}
+
+.app-header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #172554;
+    letter-spacing: -1px;
+}
+
+.app-header p {
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Search section */
+
+.search-section {
+    margin-bottom: 28px;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 480px;
+    padding: 14px 18px;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* User cards grid */
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.user-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.user-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.user-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.user-card p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+.user-card .view-details {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 9px 15px;
+    background: #4f46e5;
+    color: white;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.user-card .view-details:hover {
+    background: #3730a3;
+}
+
+/* User details page */
+
+.details-container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.details-container h2 {
+    font-size: 24px;
+    color: #172554;
+    margin-bottom: 24px;
+}
+
+.details-container p {
+    font-size: 14px;
+    color: #475569;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+    overflow-wrap: anywhere;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Loading, error and empty states */
+
+.status-message {
+    padding: 24px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.error-message {
+    color: #dc2626;
+}
+
+
+.user-form {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.user-form h2 {
+    margin-bottom: 24px;
+    color: #172554;
+}
+
+.user-form fieldset {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.user-form legend {
+    padding: 0 8px;
+    font-weight: 700;
+    color: #3730a3;
+}
+
+.user-form label {
+    display: block;
+    margin: 14px 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.user-form input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+}
+
+.user-form input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.form-actions button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    background: #4f46e5;
+    color: white;
+}
+
+.form-actions button:last-child {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+    .app-container {
+        padding: 24px 16px;
+    }
+
+    .app-header h1 {
+        font-size: 25px;
+    }
+
+    .users-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-container {
+        padding: 22px;
+    }
+    
+    .user-form {
+        padding: 18px;
+    }
+}
