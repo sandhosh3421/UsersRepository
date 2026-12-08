@@ -32,21 +32,20 @@ function UserDetails() {
         <>
 
             <Link to='/' className="back-link">Back</Link>
-            {loading && <p>Loading...</p>}
-            {error && <p>{error}</p>}
+            {loading && <p className="status-message">Loading employee details...</p>}
+            {error && <p className="error-message">{error}</p>}
             {!loading && !error && user &&
                 <div className="details-container">
+                    <h2>Employee Details</h2>
                     <h3>{user.id}</h3>
                     <p>Name: {user.name}</p>
                     <p>Username: {user.username}</p>
                     <p>Email: {user.email}</p>
                     <p>Phone: {user.phone}</p>
-                    <p>Website: {user.website}</p>
-                    <p>Address: {user.address.suite}, {user.address.street}, {user.address.city}</p>
-                    <p>ZipCode: {user.address.zipcode}</p>
-                    <p>Company: {user.company.name}</p>
-                    <p>Company catchphrase: {user.company.catchPhrase}</p>
-                    <p>Business: {user.company.bs}</p>
+                    <p>Address: {user.address.street}, {user.address.city}, {user.address.zipcode}</p>
+                    <p>Department: {user.department}</p>
+                    <p>Team: {user.team}</p>
+                    <p>Role: {user.role}</p>
                 </div>
             }
         </>

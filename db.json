@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": 2,
+      "name": "Priya S",
+      "username": "priya_s",
+      "email": "priya.s@example.com",
+      "phone": "9876543211",
+      "address": {
+        "street": "Avinashi Road",
+        "city": "Peelamedu, Coimbatore",
+        "zipcode": "641004"
+      },
+      "department": "Human Resources",
+      "team": "Recruitment",
+      "role": "HR Executive"
+    },
+    {
+      "id": 3,
+      "name": "Karthik Raj",
+      "username": "karthikraj",
+      "email": "karthik.raj@example.com",
+      "phone": "9876543212",
+      "address": {
+        "street": "Mettupalayam Road",
+        "city": "Saravanampatti, Coimbatore",
+        "zipcode": "641035"
+      },
+      "department": "Engineering",
+      "team": "Backend",
+      "role": "Node.js Developer"
+    },
+    {
+      "id": 4,
+      "name": "Divya M",
+      "username": "divya_m",
+      "email": "divya.m@example.com",
+      "phone": "9876543213",
+      "address": {
+        "street": "Trichy Road",
+        "city": "Singanallur, Coimbatore",
+        "zipcode": "641005"
+      },
+      "department": "Finance",
+      "team": "Accounts",
+      "role": "Accountant"
+    },
+    {
+      "id": 5,
+      "name": "Vignesh R",
+      "username": "vignesh_r",
+      "email": "vignesh.r@example.com",
+      "phone": "9876543214",
+      "address": {
+        "street": "100 Feet Road",
+        "city": "Gandhipuram, Coimbatore",
+        "zipcode": "641012"
+      },
+      "department": "Design",
+      "team": "UI/UX",
+      "role": "UI/UX Designer"
+    },
+    {
+      "name": "Sandhosh",
+      "username": "sandy",
+      "email": "test@gmail.com",
+      "phone": "9876543215",
+      "address": {
+        "street": "Tharamangalam",
+        "city": "Omalur, Salem",
+        "zipcode": "656502"
+      },
+      "department": "Engineering",
+      "team": "Frontend",
+      "role": "React Developer",
+      "id": 6
+    },
+    {
+      "name": "Sriram",
+      "username": "sriram",
+      "email": "sriram@gmail.com",
+      "phone": "9876543216",
+      "address": {
+        "street": "Podhanur",
+        "city": "Ukkadam, Coimbatore",
+        "zipcode": "641023"
+      },
+      "department": "Engineering",
+      "team": "Data Management",
+      "role": "Data Analyst",
+      "id": 7
+    },
+    {
+      "name": "Nambirajan",
+      "username": "nambi",
+      "email": "nambirajan@gmail.com",
+      "phone": "9876543217",
+      "address": {
+        "street": "Pollachi",
+        "city": "Coimbatore",
+        "zipcode": "642001"
+      },
+      "department": "Engineering",
+      "team": "DevOps",
+      "role": "Azure Developer",
+      "id": 8
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
