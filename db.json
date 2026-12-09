@@ -1,6 +1,23 @@
 {
   "users": [
     {
+      "id": 1,
+      "name": "Administrator",
+      "username": "admin",
+      "email": "admin@example.com",
+      "phone": "",
+      "address": {
+        "street": "",
+        "city": "",
+        "zipcode": ""
+      },
+      "department": "Management",
+      "team": "Administration",
+      "role": "System Administrator",
+      "accessRole": "admin",
+      "password": "admin123"
+    },
+    {
       "id": 2,
       "name": "Priya S",
       "username": "priya_s",
@@ -13,7 +30,9 @@
       },
       "department": "Human Resources",
       "team": "Recruitment",
-      "role": "HR Executive"
+      "role": "HR Executive",
+      "accessRole": "employee",
+      "password": "priya3211"
     },
     {
       "id": 3,
@@ -28,7 +47,9 @@
       },
       "department": "Engineering",
       "team": "Backend",
-      "role": "Node.js Developer"
+      "role": "Node.js Developer",
+      "accessRole": "employee",
+      "password": "karthik3212"
     },
     {
       "id": 4,
@@ -43,7 +64,9 @@
       },
       "department": "Finance",
       "team": "Accounts",
-      "role": "Accountant"
+      "role": "Accountant",
+      "accessRole": "employee",
+      "password": "divya3213"
     },
     {
       "id": 5,
@@ -58,13 +81,15 @@
       },
       "department": "Design",
       "team": "UI/UX",
-      "role": "UI/UX Designer"
+      "role": "UI/UX Designer",
+      "accessRole": "employee",
+      "password": "vignesh3214"
     },
     {
       "name": "Sandhosh",
       "username": "sandy",
       "email": "test@gmail.com",
-      "phone": "9876543215",
+      "phone": "9865603421",
       "address": {
         "street": "Tharamangalam",
         "city": "Omalur, Salem",
@@ -73,13 +98,15 @@
       "department": "Engineering",
       "team": "Frontend",
       "role": "React Developer",
+      "password": "sandhosh3421",
+      "accessRole": "employee",
       "id": 6
     },
     {
       "name": "Sriram",
       "username": "sriram",
       "email": "sriram@gmail.com",
-      "phone": "9876543216",
+      "phone": "9876543220",
       "address": {
         "street": "Podhanur",
         "city": "Ukkadam, Coimbatore",
@@ -88,22 +115,9 @@
       "department": "Engineering",
       "team": "Data Management",
       "role": "Data Analyst",
+      "password": "sriram3220",
+      "accessRole": "employee",
       "id": 7
-    },
-    {
-      "name": "Nambirajan",
-      "username": "nambi",
-      "email": "nambirajan@gmail.com",
-      "phone": "9876543217",
-      "address": {
-        "street": "Pollachi",
-        "city": "Coimbatore",
-        "zipcode": "642001"
-      },
-      "department": "Engineering",
-      "team": "DevOps",
-      "role": "Azure Developer",
-      "id": 8
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

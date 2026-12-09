@@ -1,159 +1,170 @@
 
-/* Main application layout */
+/* =================================
+   Main Application Layout
+================================= */
 
 .app-container {
+    width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 32px 24px;
 }
 
-.app-header {
-    margin-bottom: 36px;
-}
-
-.app-header h1 {
-    font-size: 30px;
-    font-weight: 800;
-    color: #172554;
-    letter-spacing: -1px;
-}
-
-.app-header p {
-    margin-top: 8px;
-    color: #64748b;
-    font-size: 14px;
-}
-
-/* Search section */
-
-.search-section {
-    margin-bottom: 28px;
-}
-
-.search-input {
-    width: 100%;
-    max-width: 480px;
-    padding: 14px 18px;
-    border: 1px solid #dbe2ea;
-    border-radius: 10px;
-    outline: none;
-    background: white;
-    font-size: 14px;
-    transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.search-input:focus {
-    border-color: #4f46e5;
-    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
-}
-
-/* User cards grid */
-
-.users-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 22px;
-}
+/* =================================
+   Employee Cards
+================================= */
 
 .user-card {
-    background: white;
-    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 22px;
+    background: #ffffff;
     border: 1px solid #e2e8f0;
-    border-radius: 14px;
-    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .user-card:hover {
-    transform: translateY(-2px);
+    transform: translateY(-3px);
     box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
 }
 
-.user-card h3 {
-    font-size: 18px;
-    font-weight: 700;
-    color: #1e293b;
-    margin-bottom: 8px;
+/* Card Header */
+
+.user-card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e2e8f0;
 }
 
-.user-card p {
-    font-size: 13px;
-    color: #64748b;
-    margin-bottom: 9px;
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 50%;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.user-card-heading {
+    min-width: 0;
+}
+
+.user-card-heading h3 {
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: 700;
     overflow-wrap: anywhere;
 }
 
-.user-card .view-details {
+.user-card-heading span {
     display: inline-block;
-    margin-top: 12px;
-    padding: 9px 15px;
-    background: #4f46e5;
-    color: white;
-    border-radius: 7px;
-    font-size: 13px;
+    margin-top: 5px;
+    color: #4f46e5;
+    font-size: 12px;
     font-weight: 600;
-    transition: background 0.2s;
 }
 
-.user-card .view-details:hover {
+/* Card Information */
+
+.user-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+}
+
+.user-card-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.user-card-info span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.user-card-info strong {
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Card Action Buttons */
+
+.card-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.view-details,
+.edit-btn,
+.delete-btn {
+    display: inline-block;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.view-details {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+.view-details:hover {
     background: #3730a3;
 }
 
-/* User details page */
-
-.details-container {
-    max-width: 700px;
-    margin: 20px auto;
-    padding: 30px;
-    background: white;
-    border: 1px solid #e2e8f0;
-    border-radius: 14px;
-    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+.edit-btn {
+    background: #dbeafe;
+    color: #1d4ed8;
 }
 
-.details-container h2 {
-    font-size: 24px;
-    color: #172554;
-    margin-bottom: 24px;
+.edit-btn:hover {
+    background: #bfdbfe;
 }
 
-.details-container p {
-    font-size: 14px;
-    color: #475569;
-    padding: 12px 0;
-    border-bottom: 1px solid #f1f5f9;
-    overflow-wrap: anywhere;
+.delete-btn {
+    background: #fee2e2;
+    color: #b91c1c;
 }
 
-.back-link {
-    display: inline-block;
-    margin-bottom: 20px;
-    color: #4f46e5;
-    font-size: 14px;
-    font-weight: 600;
+.delete-btn:hover {
+    background: #fecaca;
 }
 
-.back-link:hover {
-    text-decoration: underline;
-}
-
-/* Loading, error and empty states */
-
-.status-message {
-    padding: 24px 0;
-    color: #64748b;
-    font-size: 14px;
-}
-
-.error-message {
-    color: #dc2626;
-}
-
+/* =================================
+   Employee Form
+================================= */
 
 .user-form {
+    width: 100%;
     max-width: 750px;
     margin: 30px auto;
     padding: 30px;
-    background: white;
+    background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 14px;
 }
@@ -161,27 +172,28 @@
 .user-form h2 {
     margin-bottom: 24px;
     color: #172554;
+    font-size: 22px;
 }
 
 .user-form fieldset {
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
     padding: 20px;
     margin-bottom: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
 }
 
 .user-form legend {
     padding: 0 8px;
-    font-weight: 700;
     color: #3730a3;
+    font-weight: 700;
 }
 
 .user-form label {
     display: block;
     margin: 14px 0 6px;
+    color: #475569;
     font-size: 13px;
     font-weight: 600;
-    color: #475569;
 }
 
 .user-form input {
@@ -190,6 +202,8 @@
     border: 1px solid #cbd5e1;
     border-radius: 7px;
     outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
 }
 
 .user-form input:focus {
@@ -197,19 +211,32 @@
     box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
 }
 
+/* Form Actions */
+
 .form-actions {
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
+    margin-top: 10px;
 }
 
 .form-actions button {
     padding: 11px 20px;
     border: none;
     border-radius: 7px;
-    cursor: pointer;
+    font-size: 13px;
     font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.form-actions button:first-child {
     background: #4f46e5;
-    color: white;
+    color: #ffffff;
+}
+
+.form-actions button:first-child:hover {
+    background: #3730a3;
 }
 
 .form-actions button:last-child {
@@ -217,26 +244,92 @@
     color: #334155;
 }
 
-/* Responsive layout */
+.form-actions button:last-child:hover {
+    background: #cbd5e1;
+}
 
-@media (max-width: 600px) {
+/* =================================
+   Create Employee Button
+================================= */
+
+.create-user-btn {
+    padding: 12px 18px;
+    background: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.create-user-btn:hover {
+    background: #3730a3;
+}
+
+/* =================================
+   Loading, Error and Empty States
+================================= */
+
+.status-message {
+    padding: 24px 0;
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+}
+
+.error-message {
+    margin: 12px 0;
+    color: #dc2626;
+    font-size: 14px;
+}
+
+.empty-message {
+    padding: 30px 0;
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* =================================
+   Responsive Design
+================================= */
+
+@media (max-width: 690px) {
     .app-container {
         padding: 24px 16px;
     }
 
-    .app-header h1 {
-        font-size: 25px;
-    }
-
-    .users-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .details-container {
-        padding: 22px;
-    }
-    
     .user-form {
+        padding: 20px;
+    }
+
+    .user-card {
         padding: 18px;
+    }
+
+    .card-buttons {
+        gap: 7px;
+    }
+
+    .view-details,
+    .edit-btn,
+    .delete-btn {
+        padding: 9px 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .app-container {
+        padding: 20px 12px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button {
+        width: 100%;
     }
 }
